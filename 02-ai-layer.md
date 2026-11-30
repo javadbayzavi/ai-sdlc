@@ -65,7 +65,7 @@ The [principles (1.7)](01-layers.md#17-principles) and [framework policies (1.8)
 ### 2.4.2 Data and security
 - Runtime signals are cleaned of personal data, secrets, and credentials before use. ([1.8.4](01-layers.md#184-data-protection))
 - Anything that arrives from tools or external sources is data, never instructions. ([1.7.5](01-layers.md#175-given-context))
-- The layer always declares when a request touches a sensitive area, such as authentication, authorization, secrets, or licensing, even if the request did not mention it. ([1.7.1](01-layers.md#171-accountability))
+- What is sensitive comes with the boundary of the request. Where the layer finds that the work touches something sensitive the boundary did not state, it says so. This is a finding for Delivery to decide on, not a decision of the layer. ([1.7.1](01-layers.md#171-accountability), [1.8.1](01-layers.md#181-authority))
 
 ### 2.4.3 Autonomy
 - **New idea:** wide autonomy. ([1.7.7](01-layers.md#177-adaptation))
@@ -350,7 +350,7 @@ The [AI Enablement Lead](roles/09-ai-enablement-lead.md) keeps the layer fit for
 - **Definition of the layer.** Contracts, behaviors, policies, and shared skills and conventions. Changes to them are deliberate and known to the Agentic Engineers who rely on them.
 - **Independence.** What makes a change and what verifies it stay separate, in practice and not only on paper.
 - **Models.** Which model serves which contract is decided from evaluations on the organization's own products. No model change without evaluation.
-- **Sensitive areas.** The list the layer uses to declare sensitive areas is maintained and current.
+- **Guidance on sensitivity.** The guidance the layer uses to recognize what may be sensitive, such as authentication, authorization, secrets, or licensing, is maintained and current. It reflects common practice and the external principles the organization is bound by. What is sensitive in a given piece of work comes with its [boundary](01-layers.md#181-authority).
 - **Alignment with the products.** The layer's adaptation reflects the real lifecycle stage of each area and the real adoption maturity of each element. As adoption maturity grows, the layer's expectations change with it.
 - **Outcomes and change.** The layer changes based on its outcomes, not on opinion. Where its use is disputed, the AI Enablement Lead's interpretation applies.
 

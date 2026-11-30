@@ -143,7 +143,7 @@ Framework policies apply to every layer. A layer may make a framework policy str
 ### 1.8.1 Authority
 - A layer acts only within its purpose and on requests that come through its contracts. ([1.7.5](#175-given-context))
 - A layer never fills gaps with assumptions. When intent is unclear, conflicts with reality, or would cross a boundary, it stops and asks. ([1.7.3](#173-honesty))
-- A layer acts only within the boundary it was given. What it notices outside that boundary, it reports. ([1.7.5](#175-given-context))
+- A layer acts only within the boundary it was given. The boundary states what the work may look at or change, and which of it is sensitive. The layer that gives the boundary is accountable for it. What the receiving layer notices outside that boundary, including sensitivity the boundary did not state, it reports to that layer. The Value layer receives its boundary from outside the framework: company strategy, governance, and the external principles the organization is bound by. ([1.7.5](#175-given-context), [1.7.1](#171-accountability))
 
 ### 1.8.2 Autonomy
 - Autonomy is lowest where the stakes are highest and understanding is lowest: mature areas whose knowledge is at low adoption maturity. ([1.7.7](#177-adaptation))

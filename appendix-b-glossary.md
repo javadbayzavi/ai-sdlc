@@ -28,7 +28,7 @@ Each term is explained in a few words, with a link to where the handbook defines
 
 **Behavior.** How a layer is expected to act, for each contract it serves or each of its activities. Each layer has its own set. See [1.3](01-layers.md#13-contracts-and-behavior).
 
-**Boundary.** The limit of what a request may look at or change. What is noticed outside it is reported, not acted on. See [1.8.1](01-layers.md#181-authority).
+**Boundary.** The limit of what a request may look at or change, including which of it is sensitive. It is given by the layer that makes the request, which is accountable for it. What is noticed outside it, including sensitivity it did not state, is reported, not acted on. See [1.8.1](01-layers.md#181-authority).
 
 **Business knowledge.** The part of Delivery knowledge kept outside the code, in ticketing and documentation systems. It points to the specs that realize it. See [3.3.2](03-delivery-layer.md#332-where-knowledge-lives).
 
@@ -156,7 +156,7 @@ Each term is explained in a few words, with a link to where the handbook defines
 
 **Runtime signals.** Logs, exceptions, and other technical details from development, test, deployment, and production. They are cleaned of personal data, secrets, and credentials before use. See [2.3.1](02-ai-layer.md#231-sources) and [2.4.2](02-ai-layer.md#242-data-and-security).
 
-**Sensitive area.** An area of the product where work is never fully autonomous, such as authentication, authorization, secrets, or licensing. Its list is kept current by the AI Enablement Lead. See [1.8.2](01-layers.md#182-autonomy), [2.4.2](02-ai-layer.md#242-data-and-security), and [9.3.2](roles/09-ai-enablement-lead.md#932-in-the-ai-layer).
+**Sensitive area.** An area that the boundary of a request states as sensitive. Work touching it is never fully autonomous. The layer that gives the boundary is accountable for what it states; the layer that receives it may report sensitivity the boundary did not state. The AI Enablement Lead keeps guidance on what is commonly sensitive. See [1.8.1](01-layers.md#181-authority), [1.8.2](01-layers.md#182-autonomy), [2.4.2](02-ai-layer.md#242-data-and-security), and [2.7.2](02-ai-layer.md#272-ai-enablement-lead).
 
 **Session.** One run of a behavior. It starts from the skill, the conventions, and the request, and ends with the output. Nothing is kept between sessions except what is in an output. See [6.3.3](06-implementation-guidelines.md#633-knowledge) and [6.3.4](06-implementation-guidelines.md#634-invocation).
 

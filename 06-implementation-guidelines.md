@@ -70,8 +70,8 @@ The AI is the actor. Every behavior is started by the Agentic Engineer. Skills a
 |---|---|---|---|---|
 | [Explore](02-ai-layer.md#251-explore) | Read the repository, history, reports, pipeline results, and runtime signals; run existing tests. No write. | All sources of the layer, within the boundary | Agentic Engineer | — |
 | [Change](02-ai-layer.md#252-change) | As Explore, plus write to an isolated working copy of the repository and run builds and tests. No merge, release, or production access. | All sources of the layer, and the job description | Agentic Engineer, then Verify | Verify |
-| [Verify](02-ai-layer.md#253-verify) | Read; run builds, tests, and analysis. No write. | The change, the original job description, conventions, policies, and the sensitive-area list | Agentic Engineer | Change |
-| [Assess](02-ai-layer.md#254-assess) | Read only. | All sources of the layer, and the sensitive-area list | Agentic Engineer | — |
+| [Verify](02-ai-layer.md#253-verify) | Read; run builds, tests, and analysis. No write. | The change, the original job description, conventions, policies, and the guidance on sensitivity | Agentic Engineer | Change |
+| [Assess](02-ai-layer.md#254-assess) | Read only. | All sources of the layer, and the guidance on sensitivity | Agentic Engineer | — |
 | [Reconcile](02-ai-layer.md#255-reconcile) | Read only. | The claims, their scope, and the code | Agentic Engineer | The Change that recorded the knowledge being checked |
 
 **Adaptation of the setup.** The [autonomy policy](02-ai-layer.md#243-autonomy) of the layer sets where the Agentic Engineer reviews:

@@ -25,7 +25,7 @@ As defined in [2.7.2](../02-ai-layer.md#272-ai-enablement-lead), [3.7.3](../03-d
 - **Outcomes and change.** The layer changes based on its outcomes, not on opinion. Where its use is disputed, the AI Enablement Lead's interpretation applies.
 
 ### 9.3.2 In the AI layer
-- **Sensitive areas.** The list the layer uses to declare sensitive areas is maintained and current.
+- **Guidance on sensitivity.** The guidance the AI layer uses to recognize what may be sensitive is maintained and current.
 
 ### 9.3.3 In the implementation
 As set out in the [Implementation Guidelines](../06-implementation-guidelines.md):
@@ -45,12 +45,13 @@ None. The AI Enablement Lead defines and maintains the behaviors; the Product Ma
 - Changes to contracts, behaviors, layer policies, skills, and conventions.
 - Which model serves each contract or behavior, based on evaluation.
 - The tools and permissions of each behavior.
-- The list of sensitive areas.
+- The guidance on what is commonly sensitive.
 - The interpretation of the framework where its use is disputed.
 
 ### 9.5.2 Does not decide
 - What is worth building, or anything else that belongs to the Product Manager.
 - Whether a result is accepted, or anything else that belongs to the Agentic Engineer.
+- What is sensitive in a given piece of work. It comes with the work's [boundary](../01-layers.md#181-authority), and the layer that gives the boundary is accountable for it.
 - Any change to a [principle](../01-layers.md#17-principles), or anything that loosens a [framework policy](../01-layers.md#18-framework-policies). A layer may make a framework policy stricter, never looser.
 
 ## 9.6 Independence

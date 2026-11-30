@@ -48,7 +48,7 @@ Each business request concerns one or more features, each with its lifecycle sta
 - The two point to each other: each spec references the business record it serves, and each business record references the specs that realize it.
 
 ### 3.3.3 Precedence
-Sources of truth are defined in [the Layers chapter (1.4.2)](01-layers.md#142-sources-of-truth). Feature knowledge, designs, memory, and opinion give way to them. The code is reached only through the AI layer.
+Sources of truth are defined in [the Layers chapter (1.4.2)](01-layers.md#142-sources-of-truth). For this layer, the committed intent and its specs are the truth for what the product should do, recorded decisions for why it works the way it does, delivery records for what was delivered to whom, and usage data for how it is used. Everything else, such as designs, memory, and opinion, gives way to them. The code is reached only through the AI layer.
 
 ## 3.4 Policies
 
@@ -93,7 +93,7 @@ The [principles (1.7)](01-layers.md#17-principles) and [framework policies (1.8)
 - The explanation reflects the product as it really is, not what was intended or documented.
 - It is written in business terms. Technical detail appears only where it changes a business decision.
 - The why is traced to the decisions that shaped the feature. Where the reason has been lost, that is said instead of invented.
-- Every statement is either backed by the code or marked as unverified.
+- Every statement is backed by the source of truth for its kind of fact, or marked as unverified.
 
 **Adaptation by adoption maturity:**
 

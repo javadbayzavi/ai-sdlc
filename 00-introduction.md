@@ -40,6 +40,8 @@ A practical way in:
 3. Use [Chapter 5](05-maturity.md) to assess where your product's development stands, and [Chapter 6](06-implementation-guidelines.md) to set up what is missing.
 4. Look up terms in the [glossary (Appendix B)](appendix-b-glossary.md).
 
+Leaders deciding how their organization adopts the framework need less of the detail: [Chapter 1](01-layers.md) for the model and its principles, [Chapter 5](05-maturity.md) for how adoption is assessed and grows, [6.7](06-implementation-guidelines.md#67-implementation-by-adoption-maturity) for what is put in place at each level, and [Chapters 7 to 9](roles/07-product-manager.md) for the roles the framework relies on.
+
 ## How the handbook is organized
 
 - **Chapter 1** sets out the layers, product knowledge, the two kinds of maturity, the principles, and the framework policies.

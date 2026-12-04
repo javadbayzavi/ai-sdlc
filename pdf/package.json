@@ -1,0 +1,13 @@
+{
+  "name": "ai-sdlc-pdf",
+  "private": true,
+  "type": "module",
+  "description": "Builds the PDF edition of the handbook from its Markdown files.",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "marked": "^15.0.0",
+    "puppeteer-core": "^24.0.0"
+  }
+}

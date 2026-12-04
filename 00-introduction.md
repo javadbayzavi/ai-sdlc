@@ -18,6 +18,10 @@ The framework describes product development at three levels:
 
 For each level, it sets out the behaviors that development needs once AI is at its center, the knowledge each level keeps, the policies it follows, and what each role contributes. Around the levels, it gives the principles that hold everywhere, a way to assess how far the framework is in place, guidance for implementing it, and the three roles that run it.
 
+![The layered model](model.svg)
+
+The picture is explained in [1.10](01-layers.md#110-model).
+
 ## Who it is for
 
 - **Product Managers,** who decide what is worth building and are accountable for the value of the product.

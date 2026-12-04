@@ -6,6 +6,8 @@
 
 **Author:** Javad Bayzavi
 
+![The layered model](model.svg)
+
 ---
 
 ## Contents

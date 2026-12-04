@@ -29,6 +29,10 @@
 - A. [Alignment with Established Practices](appendix-a-alignment.md)
 - B. [Glossary](appendix-b-glossary.md)
 
+## Feedback
+
+The handbook improves through its readers. Questions, disagreements, and corrections are welcome as [issues](https://github.com/javadbayzavi/ai-sdlc/issues). Each change that follows is recorded in a new version.
+
 ---
 
 © 2026 Javad Bayzavi. Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE).

@@ -12,6 +12,8 @@
 
 ## Contents
 
+[Preface](preface.md)
+
 [Introduction](00-introduction.md)
 
 1. [Layers](01-layers.md)

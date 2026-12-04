@@ -38,3 +38,22 @@ The [principles](01-layers.md#17-principles) of the framework restate establishe
 [Honesty](01-layers.md#173-honesty) and [Given context](01-layers.md#175-given-context) have no direct counterpart; they are specific to this framework.
 
 Some policies realize an external principle directly rather than a principle of the framework. [Data protection](01-layers.md#184-data-protection) realizes information security and privacy, as set out in ISO/IEC 27001, ISO/IEC 27701, and the security practices of COBIT.
+
+## A.5 References
+
+Where this appendix cites a clause or a principle, the edition listed is the one it cites.
+
+**Standards**
+
+- ISO/IEC 38500:2015, *Information technology — Governance of IT for the organization*.
+- ISO/IEC 27001:2022, *Information security, cybersecurity and privacy protection — Information security management systems — Requirements*.
+- ISO/IEC 27701:2025, *Information security, cybersecurity and privacy protection — Privacy information management systems — Requirements and guidance*.
+- ISO 9001:2015, *Quality management systems — Requirements*. Its introduction (0.3.2) also describes the Plan-Do-Check-Act cycle.
+- ISO/IEC 33020:2019, *Information technology — Process assessment — Process measurement framework for assessment of process capability*.
+
+**Frameworks**
+
+- AXELOS, *ITIL Foundation, ITIL 4 Edition*, 2019.
+- ISACA, *COBIT 2019 Framework*, 2018.
+- AXELOS, *Managing Successful Projects with PRINCE2*, 7th edition, 2023.
+- EFQM, *The EFQM Model 2025*, 2024.

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use or adapt this handbook, please cite it as below."
+title: "AI at the Core: From Value to Code: The AI-SDLC Handbook"
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/javadbayzavi/ai-sdlc"
+authors:
+  - family-names: Bayzavi
+    given-names: Javad
+preferred-citation:
+  type: book
+  title: "AI at the Core: From Value to Code: The AI-SDLC Handbook"
+  edition: "1.0"
+  year: 2026
+  url: "https://github.com/javadbayzavi/ai-sdlc"
+  authors:
+    - family-names: Bayzavi
+      given-names: Javad

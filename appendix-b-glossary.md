@@ -64,6 +64,8 @@ Each term is explained in a few words, with a link to where the handbook defines
 
 **Discover.** The Value behavior that builds an understanding, from outside the product, of where value lies. See [4.5.1](04-value-layer.md#451-discover).
 
+**Domain.** A part of the business the product serves, with its own terms and rules, such as ordering or payments. Delivery maps business terms to technical terms for each domain. See [1.1](01-layers.md#11-the-three-layers) and [1.5](01-layers.md#15-two-kinds-of-maturity).
+
 **Draft.** An output of the AI in the Delivery or Value layer. It becomes knowledge or a decision only when its owner confirms it. See [3.4.5](03-delivery-layer.md#345-autonomy) and [4.4.6](04-value-layer.md#446-autonomy).
 
 **Element.** One of the parts that describe a layer, such as its knowledge sources, behaviors, roles, and outcomes. Adoption maturity is assessed for each element. In Chapter 6, the word also names the parts of a behavior's implementation. See [1.9](01-layers.md#19-what-defines-each-layer) and [6.2](06-implementation-guidelines.md#62-elements-of-an-implementation).
@@ -73,6 +75,8 @@ Each term is explained in a few words, with a link to where the handbook defines
 **Explain.** The Delivery behavior that gives an account of a feature in business terms: what it does, why it works that way, and its current state and risks. See [3.5.1](03-delivery-layer.md#351-explain).
 
 **Explore.** The AI-layer behavior that gives an accurate account of the product as it really is, within a boundary, including what could not be determined. See [2.5.1](02-ai-layer.md#251-explore).
+
+**Feature.** A capability of the product that users or the business rely on. Each feature has its own lifecycle stage and its own feature knowledge, and Delivery explains, weighs, and confirms the product feature by feature. See [1.1](01-layers.md#11-the-three-layers) and [3.3.1](03-delivery-layer.md#331-sources).
 
 **Feature knowledge.** The why of each feature: decisions and trade-offs, acceptance criteria, and how its business terms map to its technical parts. See [3.3.1](03-delivery-layer.md#331-sources).
 
@@ -87,6 +91,8 @@ Each term is explained in a few words, with a link to where the handbook defines
 **Honesty.** The principle that uncertainty is stated, never filled with assumptions. See [1.7.3](01-layers.md#173-honesty).
 
 **Hypothesis.** What a new idea is meant to test. For a new idea, success means the hypothesis is answered, either way. See [4.5.2](04-value-layer.md#452-shape).
+
+**Increment.** One step of a Change. The lower the adoption maturity, the smaller the increments, and for mature and retiring areas the Agentic Engineer reviews each one. See [2.5.2](02-ai-layer.md#252-change) and [6.4](06-implementation-guidelines.md#64-ai-layer).
 
 **Independence.** The principle that no one judges their own work. See [1.7.2](01-layers.md#172-independence).
 

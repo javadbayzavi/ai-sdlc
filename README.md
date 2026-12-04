@@ -2,7 +2,7 @@
 
 **From Value to Code: The AI-SDLC Handbook**
 
-**Version 1.0** · November 2026 · [Version history](CHANGELOG.md)
+**Version 1.0** · December 2026 · [Version history](CHANGELOG.md)
 
 **Author:** Javad Bayzavi
 
